@@ -1,0 +1,71 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<title>仓山区 · 城市体检与 15 分钟生活圈 | 福州市中心四区城市体检</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--ink:#22201D;--muted:#6E6A62;--line:#D9D5CB;--paper:#FFFFFF;--bg:#F3F1EA;
+--c1:#2F6B4F;--c2:#D97706;--c3:#4E79A7;--c4:#A8A29A;--a:#CFE0EF;--b:#7FA8C9;--cc:#2C5F8A;}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);font-family:"Microsoft YaHei","PingFang SC",sans-serif;color:var(--ink);
+-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@page{size:A4 portrait;margin:10mm}
+@media print{html,body{background:#fff}.sheet{margin:0;box-shadow:none;page-break-after:avoid}}
+.sheet{width:190mm;height:277mm;background:var(--paper);margin:8mm auto;padding:0;overflow:hidden;
+position:relative;box-shadow:0 2px 10px rgba(0,0,0,.10)}
+.hd{height:20mm;padding:4.2mm 0 0;border-bottom:.6pt solid var(--line);position:relative}
+.hd .code{font-size:8.6pt;font-weight:700;letter-spacing:.06em;color:var(--c1)}
+.hd .badge{display:inline-block;margin-left:2.2mm;font-size:7pt;color:var(--muted);border:.5pt solid var(--line);
+border-radius:2mm;padding:.5mm 1.6mm;vertical-align:1.2pt}
+.hd h1{font-size:15.4pt;line-height:1.15;margin-top:1.4mm;font-weight:700;letter-spacing:.01em}
+.hd .meta{position:absolute;right:0;top:4.4mm;text-align:right;font-size:6.8pt;color:var(--muted);line-height:1.6}
+.hd .flag{display:inline-block;background:#EDF3EE;color:var(--c1);border-radius:2mm;padding:.6mm 1.8mm;font-size:6.6pt}
+.kpis{height:26mm;margin-top:3mm;display:grid;grid-template-columns:repeat(4,1fr);gap:2.2mm}
+.kpi{border:.5pt solid var(--line);border-radius:2mm;padding:2.6mm 3mm;background:#FCFCFA}
+.kpi .kl{font-size:7pt;color:var(--muted);letter-spacing:.02em}
+.kpi .kv{font-size:15.5pt;font-weight:700;line-height:1.15;margin-top:.6mm;font-variant-numeric:tabular-nums}
+.kpi .kv span{font-size:7.4pt;font-weight:400;color:var(--muted);margin-left:1mm}
+.kpi .ks{font-size:6.6pt;color:var(--muted);margin-top:.6mm;line-height:1.45}
+.main{height:148mm;margin-top:4mm;display:grid;grid-template-columns:62mm 1fr;gap:3mm}
+.panel{border:.5pt solid var(--line);border-radius:2mm;padding:2.6mm 3mm;overflow:hidden}
+.panel h3{font-size:8pt;font-weight:700;margin-bottom:1.6mm;color:#1F1D1A}
+.panel h3 em{font-style:normal;font-weight:400;font-size:6.6pt;color:var(--muted);margin-left:1.4mm}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{font-size:6.7pt;line-height:1.5;padding:.9mm .8mm;border-bottom:.4pt solid #ECE9E1;text-align:right}
+th:first-child,td:first-child{text-align:left}
+thead th{font-size:6.5pt;color:var(--muted);font-weight:600;border-bottom:.6pt solid var(--line)}
+td.diff{color:var(--warn,#C0563B)}
+.note{font-size:6.2pt;color:var(--muted);line-height:1.5;margin-top:1.4mm}
+.figs{display:grid;grid-template-rows:1fr 1fr;gap:2.6mm}
+figure{border:.5pt solid var(--line);border-radius:2mm;padding:1.6mm;overflow:hidden;background:#FCFCFA}
+figure img{width:auto;height:58mm;max-width:100%;object-fit:contain;display:block;margin:0 auto}
+figcaption{font-size:6.2pt;color:var(--muted);margin-top:.8mm;line-height:1.4}
+.diag{height:52mm;margin-top:4mm;border-top:.6pt solid var(--line);padding-top:2.4mm;display:flex;flex-direction:column}
+.diag h3{font-size:8pt;font-weight:700;margin-bottom:2mm}
+.diag h3 em{font-style:normal;font-weight:400;font-size:6.5pt;color:var(--muted);margin-left:1.6mm}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:2.4mm}
+.dcard{border:.5pt solid var(--line);border-left:2.4pt solid var(--c1);border-radius:1.5mm;padding:2.2mm 2.6mm;background:#FCFCFA}
+.dcard .t{font-size:7.4pt;font-weight:700;line-height:1.35;margin-bottom:1mm}
+.dcard .b{font-size:6.5pt;line-height:1.5;color:#3A3733}
+.dcard .act{font-size:6.4pt;line-height:1.5;color:var(--c1);margin-top:1.1mm}
+.dnote{font-size:6.2pt;color:var(--muted);line-height:1.55;border-top:.4pt dotted var(--line);padding-top:1.2mm;margin-top:auto}
+.ft{position:absolute;left:0;right:0;bottom:0;height:20mm;border-top:.6pt solid var(--line);padding-top:1.6mm;
+display:grid;grid-template-columns:1fr 34mm;gap:3mm;font-size:6.1pt;color:var(--muted);line-height:1.45}
+.ft .pg{text-align:right;font-size:6.6pt;color:var(--ink)}
+.ft b{color:#3A3733;font-weight:600}
+.rule{height:1.6mm}
+@media print{.sheet{margin:0!important;box-shadow:none!important}body{background:#fff}}
+</style></head><body>
+<div class="sheet" data-unit="D03_cangshan" data-kind="district">
+<header class="hd">
+  <div><span class="code">D03</span><span class="badge">行政区体检单页</span></div>
+  <h1>仓山区 · 城市体检与 15 分钟生活圈</h1>
+  <div class="meta"><span class="flag">口径：500 m 网格 · A/B/C 三口径</span><br>
+  数据基期 2024 · 中心四区 758.4 km² · EPSG:4549 / WGS84</div>
+</header>
+<div class="kpis"><!--KPI--><div class="kpi" data-kpi="pop"><div class="kl">常住人口</div><div class="kv">118.7<span>万人</span></div><div class="ks">密度 7,758 人/km² · 面积 153.0 km²</div></div><div class="kpi" data-kpi="dual"><div class="kl">15 min 双缺人口</div><div class="kv">53.7<span>万人</span></div><div class="ks">占活跃人口 45.4% · 374/564 格</div></div><div class="kpi" data-kpi="primary"><div class="kl">基层医疗 800 m（C 口径）</div><div class="kv">56.6<span>%</span></div><div class="ks">500 m 口径 38.9% · A/B 25.5/28.6%</div></div><div class="kpi" data-kpi="tod"><div class="kl">TOD 800 m POI 覆盖</div><div class="kv">61.3<span>%</span></div><div class="ks">土地覆盖 44.2% · 45 座地铁站</div></div><!--/KPI--></div>
+<main class="main">
+<div class="panel"><h3>指标对照 <em>本区 vs 中心四区合计</em></h3><table><thead><tr><th>指标</th><th>本区</th><th>四区合计</th><th>差值</th></tr></thead><tbody><tr><td>常住人口（万人）</td><td>118.7</td><td>309.4</td><td class='diff'>-190.7</td></tr><tr><td>人口密度（人/km²）</td><td>7,758</td><td>4,080</td><td class='diff'>+3,678</td></tr><tr><td>活跃建成区（格）</td><td>564</td><td>1,225</td><td class='diff'>-661</td></tr><tr><td>双缺人口（万人）</td><td>53.7</td><td>78.5</td><td class='diff'>-24.8</td></tr><tr><td>双缺占活跃人口（%）</td><td>45.4</td><td>25.6</td><td class='diff'>+19.8</td></tr><tr><td>基层医疗 800 m C（%）</td><td>56.6</td><td>76.2</td><td class='diff'>-19.6</td></tr><tr><td>基层医疗 500 m C（%）</td><td>38.9</td><td>61.5</td><td class='diff'>-22.5</td></tr><tr><td>公园 500 m C（%）</td><td>27.8</td><td>48.4</td><td class='diff'>-20.6</td></tr><tr><td>基础教育 500 m C（%）</td><td>83.4</td><td>90.4</td><td class='diff'>-7.0</td></tr><tr><td>商业商超 500 m C（%）</td><td>67.5</td><td>80.5</td><td class='diff'>-12.9</td></tr><tr><td>TOD 800 m POI 覆盖（%）</td><td>61.3</td><td>65.2</td><td class='diff'>-3.9</td></tr><tr><td>地铁站（座）</td><td>45</td><td>81</td><td class='diff'>-36</td></tr></tbody></table><p class="note">覆盖率 = 500/800 m 缓冲近似（非路网等时圈）；C 为人口加权、A 为行政面积、B 为活跃网格。双缺 = 500 m 内既无公园、又无基层医疗；台江活跃格面积占比 101.7% 属整格口径溢出，未截断。</p></div>
+<div class="figs"><figure><img src="../assets/D03_cangshan_spatial.png" alt="图 1　仓山区 活跃网格 C1–C4 分型与地铁站（EPSG:4549，500 m 网格）"><figcaption>图 1　仓山区 活跃网格 C1–C4 分型与地铁站（EPSG:4549，500 m 网格）</figcaption></figure><figure><img src="../assets/D03_cangshan_coverage.png" alt="图 2　仓山区 五类设施三口径覆盖率 vs 四区合计（A 面积 / B 网格 / C 人口）"><figcaption>图 2　仓山区 五类设施三口径覆盖率 vs 四区合计（A 面积 / B 网格 / C 人口）</figcaption></figure></div>
+</main>
+<section class="diag"><h3>定量诊断与规划行动 <em>规则 R1–R8 · 每条均含本单元实测数值</em></h3><div class="cards"><div class="dcard"><div class="t">双缺口严重：53.7 万人、占活跃人口 45.4%</div><div class="b">仓山区活跃建成区 564 格中有 374 个 500 m 双缺格（66.3%），其中 C2 146/211 格、C3 187/214 格、C4 41/57 格（双缺格/该型总格）。</div><div class="act">行动：双缺集中区优先列入三年补短板清单：以 500 m 网格为单位布点，先补基层医疗、再补口袋公园；仓山式大面积缺口（374 格）应按「卫生站 + 口袋公园」成对配置，避免单项设施空转。</div></div><div class="dcard"><div class="t">基层医疗 800 m C 口径 56.6%，不足</div><div class="b">同区 500 m 口径为 38.9%，A/B 口径分别 25.5/28.6%；与四区合计（76.2%）相差 -19.6 pp。</div><div class="act">行动：按 800 m 服务半径校核卫生站缺口：优先与轨道站点、商业综合体复合设置，以既有房源改造为主，不新增独立用地。</div></div><div class="dcard"><div class="t">口径背离最大：基础教育 500 m A 50.6% / C 83.4%（差 32.7 pp）</div><div class="b">仓山区 的「按地平均」与「按人落位」差距在 基础教育 500 m 最明显，说明设施与人口分布错位。</div><div class="act">行动：规划校核一律以 C 口径为准、A/B 仅作敏感性对照；新增设施按人口热力落位，避免按行政区面积摊派。</div></div></div><div class="dnote">读法：本页比值均为 500 m 网格口径；A/B 为敏感性对照，C 为主口径；格数指活跃建成网格（1,225 格），不代表行政区全域；分型覆盖率来自 500 m 格内均值（与区县 800 m 口径不可直接比较）。</div></section>
+<footer class="ft"><div><b>数据溯源</b>　数据：福州 2025 统计年鉴（13 区县）· 高德 POI（原始 2,993→清洗 2,842，核心公服 2,137）· OSM 步行路网 · JRC GHSL E2025 R6_C30 100 m（年鉴校准）| 投影 EPSG:4549<br><b>局限声明</b>　局限：POI 为高德单次查询 200–225 条上限截断样本；覆盖率为 500/800 m 缓冲近似，仅鼓楼做过 15 min 步行等时圈校验；无官方街道边界，本期不下钻街道；SHAP 为模型关联而非因果。</div><div class="pg">D03　03 / 08</div></footer>
+</div></body></html>

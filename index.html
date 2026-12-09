@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>城乡规划 × AI 与空间数据科学 · 个人实战作品集</title>
+<meta name="description" content="福州中心四区城市体检与 15 分钟生活圈：20 天端到端工程实践作品集">
+<link rel="stylesheet" href="./css/portfolio.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#top"><span class="dot"></span>规划 × AI 作品集</a>
+  <nav>
+    <a href="#works">作品</a><a href="#gallery">图廊</a><a href="#method">方法</a><a href="#limits">局限</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">福州市中心四区 · 2024 数据基期</p>
+    <h1>城乡规划 × AI 与空间数据科学<br><em>个人实战作品集</em></h1>
+    <p class="lede">聚焦福州市中心四区城市体检与 15 分钟生活圈，用 20 天完成一条从原始年鉴、POI、OSM 路网到交互大屏、分型报告与规范问答库的端到端工程实践。</p>
+    <div class="kpis" id="kpis">
+      <div class="kpi"><span class="k" data-kpi="pop_wan">—</span><span class="u">万</span><p>中心四区常住人口</p></div>
+      <div class="kpi"><span class="k" data-kpi="grids_active">—</span><span class="u">格</span><p>500 m 活跃建成网格</p></div>
+      <div class="kpi"><span class="k" data-kpi="dual_pop_wan">—</span><span class="u">万</span><p>双缺口人口</p></div>
+      <div class="kpi"><span class="k" data-kpi="tod800_poi_pct">—</span><span class="u">%</span><p>TOD 800 m POI 覆盖</p></div>
+    </div>
+    <div class="cta">
+      <a class="btn primary" href="./dashboard.html">体验城市体检交互大屏 →</a>
+      <a class="btn ghost" href="./reports/index.html">浏览分区分型报告 →</a>
+    </div>
+  </div>
+  <figure class="hero-shot">
+    <img src="./gallery/dashboard.jpg" alt="城市体检交互大屏实景">
+    <figcaption>Day 16–17 交互大屏：三向联动 · 三口径切换 · 移动端适配</figcaption>
+  </figure>
+</section>
+
+<section id="works" class="block">
+  <div class="sec-head"><h2>四大核心作品</h2><p>全部为本站内可交互的真实产物，非截图占位</p></div>
+  <div class="cards">
+    <article class="card">
+      <img src="./gallery/dashboard.jpg" alt="交互决策大屏">
+      <div class="card-b">
+        <span class="tag">Web 大屏</span>
+        <h3>城市体检交互决策大屏</h3>
+        <p>网格点击、KPI、三张图表三向联动；A/B/C 三口径切换；C1–C4 分型与双缺口专题；1440 桌面与 390 手机自适应。</p>
+        <a class="more" href="./dashboard.html">打开大屏 →</a>
+      </div>
+    </article>
+    <article class="card">
+      <img src="./gallery/map.jpg" alt="WGS84 交互专题地图">
+      <div class="card-b">
+        <span class="tag">Leaflet</span>
+        <h3>全链 WGS84 零偏移专题地图</h3>
+        <p>六图层可切换：行政边界、活跃网格、地铁站、双缺口热区、核心公服热力、鼓楼步行等时圈；底图三选一，全程不混挂 GCJ-02 瓦片。</p>
+        <a class="more" href="./map.html">进入地图 →</a>
+      </div>
+    </article>
+    <article class="card">
+      <img src="./gallery/reports.jpg" alt="分区分型体检报告">
+      <div class="card-b">
+        <span class="tag">A4 排版</span>
+        <h3>分区分型单页体检报告</h3>
+        <p>四区 + 四型统一模板，原生可编辑表格与数据驱动配图；每页一页 A4 不溢出，附合集 PDF 与街道级扩展接口。</p>
+        <a class="more" href="./reports/index.html">浏览报告索引 →</a>
+      </div>
+    </article>
+    <article class="card card-tools">
+      <div class="card-b">
+        <span class="tag">Streamlit</span>
+        <h3>规划提效工具套件</h3>
+        <p>坐标四系转换器、规划质检与地理编码器、零幻觉规范问答库。Day 20 展示实景与本地启动方式，公网入口在部署后点亮。</p>
+        <div class="tools">
+          <figure><img src="./gallery/tool_coord.png" alt="坐标转换器"><figcaption>坐标四系转换</figcaption></figure>
+          <figure><img src="./gallery/tool_qc.png" alt="质检与地理编码"><figcaption>质检 + 地理编码</figcaption></figure>
+          <figure><img src="./gallery/tool_kb.png" alt="规范问答库"><figcaption>规范问答（防幻觉）</figcaption></figure>
+        </div>
+        <p class="hint" id="tool-hint">本地启动：在项目根目录运行 <code>05_tools_streamlit/run_coord_tool.bat</code> 等脚本。</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="gallery" class="block">
+  <div class="sec-head"><h2>科研级制图与技术路线</h2><p>点击任意图放大；← → 切换，ESC 关闭</p></div>
+  <div class="grid-gallery">
+    <figure class="shot" data-full="./gallery/fig01_tod.png" data-cap="研究区与轨交 TOD：81 站 500/800 m 覆盖与「土地—设施」错位">
+      <img src="./gallery/fig01_tod.png" alt="研究区与 TOD"><figcaption>图 1　研究区与轨交 TOD</figcaption></figure>
+    <figure class="shot" data-full="./gallery/fig02_living.png" data-cap="15 分钟生活圈：等时圈 vs 直线圆、A/B/C 三口径、双缺人口热区">
+      <img src="./gallery/fig02_living.png" alt="生活圈三口径"><figcaption>图 2　生活圈与三口径</figcaption></figure>
+    <figure class="shot" data-full="./gallery/fig03_cluster.png" data-cap="C1–C4 空间分型：K 值评估、四型画像与空间分布">
+      <img src="./gallery/fig03_cluster.png" alt="空间分型"><figcaption>图 3　空间分型与画像</figcaption></figure>
+    <figure class="shot" data-full="./gallery/fig04_shap.png" data-cap="SHAP 驱动归因：基层医疗是第一分型变量，C2 为优先靶区">
+      <img src="./gallery/fig04_shap.png" alt="SHAP 归因"><figcaption>图 4　SHAP 驱动归因</figcaption></figure>
+    <figure class="shot" data-full="./gallery/fig05_roadmap.png" data-cap="技术路线：数据底座 → 清洗融合 → 空间分析 → 分型解释 → 规划研判">
+      <img src="./gallery/fig05_roadmap.png" alt="技术路线"><figcaption>图 5　技术路线</figcaption></figure>
+    <figure class="shot" data-full="./gallery/tool_coord.png" data-cap="Streamlit 工具①：WGS84 / GCJ-02 / BD-09 / CGCS2000(4549) 四系互转">
+      <img src="./gallery/tool_coord.png" alt="坐标转换器"><figcaption>工具①　坐标四系转换</figcaption></figure>
+    <figure class="shot" data-full="./gallery/tool_qc.png" data-cap="Streamlit 工具②：规划表格质检 + 批量地理编码（离线/在线双模式）">
+      <img src="./gallery/tool_qc.png" alt="质检与地理编码"><figcaption>工具②　质检 + 地理编码</figcaption></figure>
+    <figure class="shot" data-full="./gallery/tool_kb.png" data-cap="Streamlit 工具③：规划规范本地问答（原文可溯源、阈值熔断）">
+      <img src="./gallery/tool_kb.png" alt="规范问答库"><figcaption>工具③　规范问答（防幻觉）</figcaption></figure>
+  </div>
+</section>
+
+<section id="method" class="block">
+  <div class="sec-head"><h2>方法论、Skill 沉淀与避坑实证</h2><p>规则来自 20 天里真实踩过的坑，不是教科书摘抄</p></div>
+  <div class="method">
+    <div class="mcard">
+      <h3>Skill 01　规划统计口径防翻车（H1–H12）</h3>
+      <ul>
+        <li>绝对量明细相加必须等于官方汇总，差值超容差即停。</li>
+        <li>比率、增速、人均值禁止直接求和或简单平均，只能加权。</li>
+        <li>merge/sjoin 前后行数必须显式断言；主键不唯一先聚合。</li>
+        <li>清洗漏斗逐项对账，原始 − 各项剔除 = 干净层。</li>
+        <li>空白格可能是文本 “nan”；统一转 NA 再处理。</li>
+        <li>GCJ-02 与 WGS84 混用必须纠偏，点位与底图不能错位。</li>
+        <li>区县名称与统计口径 1:1 对齐，缺/多/别名先映射。</li>
+        <li>单位缺失或混用（元/万元、㎡/公顷）不得直接计算。</li>
+      </ul>
+    </div>
+    <div class="mcard">
+      <h3>Skill 02　Python GIS 空间分析（G1–G12）</h3>
+      <ul>
+        <li>全流程统一 EPSG:4549，4326 只做交换格式，禁用 3857 量面积。</li>
+        <li>BD-09 必须经 GCJ-02 中转，只做一次重投影，防二次纠偏。</li>
+        <li>缓冲前先 union_all 再与面求交，否则重叠率翻倍。</li>
+        <li>sjoin 前后断言行数；跨区格按最大相交面积归属。</li>
+        <li>人口总量用 sum、密度/强度用 mean，不能混。</li>
+        <li>KDE 外扩 3h 后裁剪，守恒率须落在 99.5%–100.5%。</li>
+        <li>等时圈只算路网覆盖范围，跨区吸附设上限并扣减预算。</li>
+        <li>聚类只用活跃建成格，不把山地水域拉进模型。</li>
+      </ul>
+    </div>
+  </div>
+  <div class="pitfalls">
+    <h3>六项实测避坑实证</h3>
+    <div class="pit-grid">
+      <div class="pit"><b>+24.4%</b><span>Web 墨卡托量面积，福州全域普遍高估；罗源最高 +25.4%。</span></div>
+      <div class="pit"><b>+108%</b><span>用 1,000 m 直线圆代替 15 min 步行等时圈，面积虚高近一倍。</span></div>
+      <div class="pit"><b>25×</b><span>强度栅格误用 sum 汇总，结果被格数放大 25 倍。</span></div>
+      <div class="pit"><b>0.000%</b><span>GHSL 人口与年鉴校准后，四区总量误差归零。</span></div>
+      <div class="pit"><b>590.9 m</b><span>GCJ-02 直接落 WGS84 底图的典型偏移，已用迭代反解纠正。</span></div>
+      <div class="pit"><b>0.12</b><span>规范问答相似度熔断阈值，低于即拒答，不编造条文。</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="limits" class="block">
+  <div class="sec-head"><h2>数据基期与已知局限</h2><p>与大屏、报告共用同一份 meta_kpi.json，不另写一套说法</p></div>
+  <ul class="limits" id="limits-list"><li>正在读取口径说明…</li></ul>
+  <p class="src">数据来源：福州 2025 统计年鉴 · 高德 POI · OSM 步行路网 · JRC GHSL E2025 · 统一投影 EPSG:4549</p>
+</section>
+</main>
+
+<footer class="foot">
+  <div>城乡规划 × AI 与空间数据科学 · 个人实战作品集　　静态自包含部署版 · 支持桌面与移动端浏览</div>
+  <div class="muted">本站为静态自包含页面，不收集任何访问数据；地图与报告均为离线资源。</div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片放大">
+  <button class="lb-close" id="lb-close" aria-label="关闭">×</button>
+  <button class="lb-prev" id="lb-prev" aria-label="上一张">‹</button>
+  <figure><img id="lb-img" src="" alt=""><figcaption id="lb-cap"></figcaption></figure>
+  <button class="lb-next" id="lb-next" aria-label="下一张">›</button>
+</div>
+<script src="./js/portfolio.js"></script>
+</body>
+</html>

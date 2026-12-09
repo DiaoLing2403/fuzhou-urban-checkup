@@ -1,0 +1,71 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<title>C1 高密成熟核心区 · 空间分型体检单页 | 福州市中心四区城市体检</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--ink:#22201D;--muted:#6E6A62;--line:#D9D5CB;--paper:#FFFFFF;--bg:#F3F1EA;
+--c1:#2F6B4F;--c2:#D97706;--c3:#4E79A7;--c4:#A8A29A;--a:#CFE0EF;--b:#7FA8C9;--cc:#2C5F8A;}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);font-family:"Microsoft YaHei","PingFang SC",sans-serif;color:var(--ink);
+-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@page{size:A4 portrait;margin:10mm}
+@media print{html,body{background:#fff}.sheet{margin:0;box-shadow:none;page-break-after:avoid}}
+.sheet{width:190mm;height:277mm;background:var(--paper);margin:8mm auto;padding:0;overflow:hidden;
+position:relative;box-shadow:0 2px 10px rgba(0,0,0,.10)}
+.hd{height:20mm;padding:4.2mm 0 0;border-bottom:.6pt solid var(--line);position:relative}
+.hd .code{font-size:8.6pt;font-weight:700;letter-spacing:.06em;color:var(--c1)}
+.hd .badge{display:inline-block;margin-left:2.2mm;font-size:7pt;color:var(--muted);border:.5pt solid var(--line);
+border-radius:2mm;padding:.5mm 1.6mm;vertical-align:1.2pt}
+.hd h1{font-size:15.4pt;line-height:1.15;margin-top:1.4mm;font-weight:700;letter-spacing:.01em}
+.hd .meta{position:absolute;right:0;top:4.4mm;text-align:right;font-size:6.8pt;color:var(--muted);line-height:1.6}
+.hd .flag{display:inline-block;background:#EDF3EE;color:var(--c1);border-radius:2mm;padding:.6mm 1.8mm;font-size:6.6pt}
+.kpis{height:26mm;margin-top:3mm;display:grid;grid-template-columns:repeat(4,1fr);gap:2.2mm}
+.kpi{border:.5pt solid var(--line);border-radius:2mm;padding:2.6mm 3mm;background:#FCFCFA}
+.kpi .kl{font-size:7pt;color:var(--muted);letter-spacing:.02em}
+.kpi .kv{font-size:15.5pt;font-weight:700;line-height:1.15;margin-top:.6mm;font-variant-numeric:tabular-nums}
+.kpi .kv span{font-size:7.4pt;font-weight:400;color:var(--muted);margin-left:1mm}
+.kpi .ks{font-size:6.6pt;color:var(--muted);margin-top:.6mm;line-height:1.45}
+.main{height:148mm;margin-top:4mm;display:grid;grid-template-columns:62mm 1fr;gap:3mm}
+.panel{border:.5pt solid var(--line);border-radius:2mm;padding:2.6mm 3mm;overflow:hidden}
+.panel h3{font-size:8pt;font-weight:700;margin-bottom:1.6mm;color:#1F1D1A}
+.panel h3 em{font-style:normal;font-weight:400;font-size:6.6pt;color:var(--muted);margin-left:1.4mm}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{font-size:6.7pt;line-height:1.5;padding:.9mm .8mm;border-bottom:.4pt solid #ECE9E1;text-align:right}
+th:first-child,td:first-child{text-align:left}
+thead th{font-size:6.5pt;color:var(--muted);font-weight:600;border-bottom:.6pt solid var(--line)}
+td.diff{color:var(--warn,#C0563B)}
+.note{font-size:6.2pt;color:var(--muted);line-height:1.5;margin-top:1.4mm}
+.figs{display:grid;grid-template-rows:1fr 1fr;gap:2.6mm}
+figure{border:.5pt solid var(--line);border-radius:2mm;padding:1.6mm;overflow:hidden;background:#FCFCFA}
+figure img{width:auto;height:58mm;max-width:100%;object-fit:contain;display:block;margin:0 auto}
+figcaption{font-size:6.2pt;color:var(--muted);margin-top:.8mm;line-height:1.4}
+.diag{height:52mm;margin-top:4mm;border-top:.6pt solid var(--line);padding-top:2.4mm;display:flex;flex-direction:column}
+.diag h3{font-size:8pt;font-weight:700;margin-bottom:2mm}
+.diag h3 em{font-style:normal;font-weight:400;font-size:6.5pt;color:var(--muted);margin-left:1.6mm}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:2.4mm}
+.dcard{border:.5pt solid var(--line);border-left:2.4pt solid var(--c1);border-radius:1.5mm;padding:2.2mm 2.6mm;background:#FCFCFA}
+.dcard .t{font-size:7.4pt;font-weight:700;line-height:1.35;margin-bottom:1mm}
+.dcard .b{font-size:6.5pt;line-height:1.5;color:#3A3733}
+.dcard .act{font-size:6.4pt;line-height:1.5;color:var(--c1);margin-top:1.1mm}
+.dnote{font-size:6.2pt;color:var(--muted);line-height:1.55;border-top:.4pt dotted var(--line);padding-top:1.2mm;margin-top:auto}
+.ft{position:absolute;left:0;right:0;bottom:0;height:20mm;border-top:.6pt solid var(--line);padding-top:1.6mm;
+display:grid;grid-template-columns:1fr 34mm;gap:3mm;font-size:6.1pt;color:var(--muted);line-height:1.45}
+.ft .pg{text-align:right;font-size:6.6pt;color:var(--ink)}
+.ft b{color:#3A3733;font-weight:600}
+.rule{height:1.6mm}
+@media print{.sheet{margin:0!important;box-shadow:none!important}body{background:#fff}}
+</style></head><body>
+<div class="sheet" data-unit="C01_core" data-kind="cluster">
+<header class="hd">
+  <div><span class="code">C01</span><span class="badge">空间分型体检单页</span></div>
+  <h1>C1 高密成熟核心区 · 空间分型体检单页</h1>
+  <div class="meta"><span class="flag">口径：500 m 网格 · A/B/C 三口径</span><br>
+  数据基期 2024 · 中心四区 758.4 km² · EPSG:4549 / WGS84</div>
+</header>
+<div class="kpis"><!--KPI--><div class="kpi" data-kpi="scale"><div class="kl">活跃网格 / 面积</div><div class="kv">325<span>格</span></div><div class="ks">81.25 km² · 占活跃建成区 26.5%</div></div><div class="kpi" data-kpi="pop"><div class="kl">承载人口</div><div class="kv">190.0<span>万人</span></div><div class="ks">密度 21,270 人/km² · 占四区 61.9%</div></div><div class="kpi" data-kpi="primary"><div class="kl">基层医疗 500 m（覆盖均值）</div><div class="kv">100<span>%</span></div><div class="ks">公园 60% · 教育 98% · 商业 85%</div></div><div class="kpi" data-kpi="metro"><div class="kl">距地铁中位</div><div class="kv">643<span>m</span></div><div class="ks">双缺格 0/325（0.0%）</div></div><!--/KPI--></div>
+<main class="main">
+<div class="panel"><h3>指标对照 <em>本型 vs 中心四区整体</em></h3><table><thead><tr><th>指标</th><th>本型</th><th>四区整体</th><th>差值</th></tr></thead><tbody><tr><td>活跃网格（格）</td><td>325</td><td>1,225</td><td class='diff'>-900</td></tr><tr><td>面积（km²）</td><td>81.25</td><td>299.68</td><td class='diff'>-218.43</td></tr><tr><td>承载人口（万人）</td><td>190.0</td><td>306.7</td><td class='diff'>-116.7</td></tr><tr><td>人口密度（人/km²）</td><td>21,270</td><td>10,323</td><td class='diff'>+10,947</td></tr><tr><td>基层医疗 500 m 均值（%）</td><td>100</td><td>61</td><td class='diff'>+39</td></tr><tr><td>公园 500 m 均值（%）</td><td>60</td><td>48</td><td class='diff'>+12</td></tr><tr><td>教育 500 m 均值（%）</td><td>98</td><td>90</td><td class='diff'>+8</td></tr><tr><td>商业 500 m 均值（%）</td><td>85</td><td>80</td><td class='diff'>+5</td></tr><tr><td>距地铁中位（m）</td><td>643</td><td>1,228</td><td class='diff'>-585</td></tr><tr><td>双缺格占比（%）</td><td>0.0</td><td>55.0</td><td class='diff'>-55.0</td></tr><tr><td>3×3 功能混合度</td><td>0.84</td><td>0.55</td><td class='diff'>+0.29</td></tr></tbody></table><p class="note">分型覆盖率为「该类网格的 500 m 覆盖均值」（0–1 型内平均），与区县报告的 800 m 覆盖率半径不同，不可直接与区县 800 m 口径对比。</p></div>
+<div class="figs"><figure><img src="../assets/C01_core_spatial.png" alt="图 1　C1 高密成熟核心区 网格空间分布（500 m 活跃格）"><figcaption>图 1　C1 高密成熟核心区 网格空间分布（500 m 活跃格）</figcaption></figure><figure><img src="../assets/C01_core_profile.png" alt="图 2　C1 分区人口分布与 SHAP Top4 特征贡献"><figcaption>图 2　C1 分区人口分布与 SHAP Top4 特征贡献</figcaption></figure></div>
+</main>
+<section class="diag"><h3>定量诊断与规划行动 <em>规则 R1–R8 · 每条均含本单元实测数值</em></h3><div class="cards"><div class="dcard"><div class="t">人口分布：鼓楼 最多（53.8 万人）</div><div class="b">仓山 46.1、台江 38.3、晋安 51.9、鼓楼 53.8（万人）。</div><div class="act">行动：分型跨区分布，施策主体应落到区级：由所在区按本型标准补点，市级只做跨区统筹与考核。</div></div><div class="dcard"><div class="t">双缺口 0/325 格（0.0%）</div><div class="b">C1 型共 325 个活跃 500 m 格、81.25 km²，其中 0 格 500 m 内既无公园、又无基层医疗。</div><div class="act">行动：本型无 500 m 双缺格，维持现状并转向服务品质提升。</div></div><div class="dcard"><div class="t">距地铁中位 643 m，人口密度 21,270 人/km²</div><div class="b">C1 型承载 190.0 万人（占四区 61.9%），3×3 功能混合度 0.84。</div><div class="act">行动：沿轨道站点 800 m 范围集中补设施，提高单位投入的服务人口。</div></div></div><div class="dnote">读法：本页比值均为 500 m 网格口径；A/B 为敏感性对照，C 为主口径；格数指活跃建成网格（1,225 格），不代表行政区全域；分型覆盖率来自 500 m 格内均值（与区县 800 m 口径不可直接比较）。</div></section>
+<footer class="ft"><div><b>数据溯源</b>　数据：500 m 网格 3,243（活跃 1,225）· 8 特征 KMeans（K=4，随机种子 42）· RF 5 折 CV 97.8% · SHAP TreeExplainer | 投影 EPSG:4549<br><b>局限声明</b>　局限：POI 为高德单次查询 200–225 条上限截断样本；覆盖率为 500/800 m 缓冲近似，仅鼓楼做过 15 min 步行等时圈校验；无官方街道边界，本期不下钻街道；SHAP 为模型关联而非因果。</div><div class="pg">C01　05 / 08</div></footer>
+</div></body></html>

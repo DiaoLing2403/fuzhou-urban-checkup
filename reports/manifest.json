@@ -1,0 +1,169 @@
+{
+  "generated_at": "2026-12-09T22:00:38",
+  "units": [
+    {
+      "code": "D01",
+      "file": "D01_gulou",
+      "kind": "district",
+      "title": "鼓楼区 · 城市体检与 15 分钟生活圈",
+      "html": "html/report_D01_gulou.html",
+      "pdf": "pdf/report_D01_gulou.pdf",
+      "assets": [
+        "assets/D01_gulou_spatial.png",
+        "assets/D01_gulou_coverage.png"
+      ],
+      "kpi": {
+        "pop_wan": 68.3,
+        "dual_pop_wan": 6.0,
+        "dual_share_pct": 8.9,
+        "primary800_c": 92.3,
+        "tod800_poi_pct": 69.23
+      }
+    },
+    {
+      "code": "D02",
+      "file": "D02_taijiang",
+      "kind": "district",
+      "title": "台江区 · 城市体检与 15 分钟生活圈",
+      "html": "html/report_D02_taijiang.html",
+      "pdf": "pdf/report_D02_taijiang.pdf",
+      "assets": [
+        "assets/D02_taijiang_spatial.png",
+        "assets/D02_taijiang_coverage.png"
+      ],
+      "kpi": {
+        "pop_wan": 41.8,
+        "dual_pop_wan": 0.3,
+        "dual_share_pct": 0.6,
+        "primary800_c": 97.95,
+        "tod800_poi_pct": 71.46
+      }
+    },
+    {
+      "code": "D03",
+      "file": "D03_cangshan",
+      "kind": "district",
+      "title": "仓山区 · 城市体检与 15 分钟生活圈",
+      "html": "html/report_D03_cangshan.html",
+      "pdf": "pdf/report_D03_cangshan.pdf",
+      "assets": [
+        "assets/D03_cangshan_spatial.png",
+        "assets/D03_cangshan_coverage.png"
+      ],
+      "kpi": {
+        "pop_wan": 118.7,
+        "dual_pop_wan": 53.7,
+        "dual_share_pct": 45.4,
+        "primary800_c": 56.58,
+        "tod800_poi_pct": 61.29
+      }
+    },
+    {
+      "code": "D04",
+      "file": "D04_jinan",
+      "kind": "district",
+      "title": "晋安区 · 城市体检与 15 分钟生活圈",
+      "html": "html/report_D04_jinan.html",
+      "pdf": "pdf/report_D04_jinan.pdf",
+      "assets": [
+        "assets/D04_jinan_spatial.png",
+        "assets/D04_jinan_coverage.png"
+      ],
+      "kpi": {
+        "pop_wan": 80.6,
+        "dual_pop_wan": 18.5,
+        "dual_share_pct": 23.4,
+        "primary800_c": 80.21,
+        "tod800_poi_pct": 62.02
+      }
+    },
+    {
+      "code": "C01",
+      "file": "C01_core",
+      "kind": "cluster",
+      "title": "C1 高密成熟核心区 · 空间分型体检单页",
+      "html": "html/report_C01_core.html",
+      "pdf": "pdf/report_C01_core.pdf",
+      "assets": [
+        "assets/C01_core_spatial.png",
+        "assets/C01_core_profile.png"
+      ],
+      "kpi": {
+        "n": 325,
+        "pop_wan": 190.0,
+        "primary500": 1.0,
+        "dist_metro": 643.0,
+        "dual_cells": 0
+      }
+    },
+    {
+      "code": "C02",
+      "file": "C02_vitality",
+      "kind": "cluster",
+      "title": "C2 轨交商业活力区 · 空间分型体检单页",
+      "html": "html/report_C02_vitality.html",
+      "pdf": "pdf/report_C02_vitality.pdf",
+      "assets": [
+        "assets/C02_vitality_spatial.png",
+        "assets/C02_vitality_profile.png"
+      ],
+      "kpi": {
+        "n": 343,
+        "pop_wan": 90.9,
+        "primary500": 0.0,
+        "dist_metro": 806.0,
+        "dual_cells": 207
+      }
+    },
+    {
+      "code": "C03",
+      "file": "C03_potential",
+      "kind": "cluster",
+      "title": "C3 设施滞后居住潜力区 · 空间分型体检单页",
+      "html": "html/report_C03_potential.html",
+      "pdf": "pdf/report_C03_potential.pdf",
+      "assets": [
+        "assets/C03_potential_spatial.png",
+        "assets/C03_potential_profile.png"
+      ],
+      "kpi": {
+        "n": 295,
+        "pop_wan": 24.8,
+        "primary500": 0.0,
+        "dist_metro": 1000.0,
+        "dual_cells": 256
+      }
+    },
+    {
+      "code": "C04",
+      "file": "C04_edge",
+      "kind": "cluster",
+      "title": "C4 外围低密双缺边缘区 · 空间分型体检单页",
+      "html": "html/report_C04_edge.html",
+      "pdf": "pdf/report_C04_edge.pdf",
+      "assets": [
+        "assets/C04_edge_spatial.png",
+        "assets/C04_edge_profile.png"
+      ],
+      "kpi": {
+        "n": 262,
+        "pop_wan": 1.0,
+        "primary500": 0.01,
+        "dist_metro": 4249.0,
+        "dual_cells": 210
+      }
+    }
+  ],
+  "hashes": {
+    "before": {
+      "01_data_raw": "5b037d873e226dc2ef5f603ee50fe9d14061bf1daa79a055a7c8fea540c156cd",
+      "02_data_clean": "145ddc0d1e13eebc7d4e8b6914d9f75d22404a8c2f038415bf42ef62159799c3",
+      "06_dashboard_web": "9ae806c08bd38701c6ffff4af082e0f7e30ed688a816cc9909fefb97c0c4eec5"
+    },
+    "after": {
+      "01_data_raw": "5b037d873e226dc2ef5f603ee50fe9d14061bf1daa79a055a7c8fea540c156cd",
+      "02_data_clean": "145ddc0d1e13eebc7d4e8b6914d9f75d22404a8c2f038415bf42ef62159799c3",
+      "06_dashboard_web": "9ae806c08bd38701c6ffff4af082e0f7e30ed688a816cc9909fefb97c0c4eec5"
+    }
+  }
+}
